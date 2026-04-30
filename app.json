@@ -1,0 +1,10 @@
+{
+  "expo": {
+    "name": "FinancialProductsApp",
+    "slug": "financialproductsapp",
+    "sdkVersion": "54.0.0",
+    "platforms": ["ios", "android", "web"],
+    "version": "1.0.0",
+    "scheme": "financialproductsapp"
+  }
+}
